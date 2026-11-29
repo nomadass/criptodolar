@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-11-28T17:26:32.613Z",
+  "updatedAt": "2026-11-29T01:55:42.925Z",
   "items": [
+    {
+      "title": "La cara humana de la morosidad",
+      "link": "https://www.perfil.com/economia/la-cara-humana-de-la-morosidad-aH2Vk6U5jSH5",
+      "source": "Perfil",
+      "summary": "Endeudarse para comer, pedir un préstamo para pagar otro y terminar bajo amenaza son algunas de las consecuencias del deterioro salarial. Tres historias expo…",
+      "pubDate": "2026-11-28T23:52:44.000Z"
+    },
+    {
+      "title": "2D: el futuro de la información se juega en una batalla por nuestra atención",
+      "link": "https://criptotendencia.com/2026/11/29/2d-el-futuro-de-la-informacion-se-juega-en-una-batalla-por-nuestra-atencion/",
+      "source": "CriptoTendencia",
+      "summary": "A dos días del lanzamiento, CriptoTendencia analiza cómo los algoritmos, las redes y la IA están cambiando el acceso a las noticias.",
+      "pubDate": "2026-11-29T00:17:56.000Z"
+    },
     {
       "title": "Maternar en situación de calle: entre la adaptación de los cuidados y el temor a la separación",
       "link": "https://www.perfil.com/economia/maternar-en-situacion-de-calle-entre-la-adaptacion-de-los-cuidados-y-el-temor-a-la-separacion-acblh4U6I5Ix",
@@ -9,11 +23,11 @@
       "pubDate": "2026-11-28T16:55:13.000Z"
     },
     {
-      "title": "Adam Back califica de FUD las alarmas sobre la criptografía de Bitcoin y la IA",
-      "link": "https://www.criptonoticias.com/comunidad/adam-back-califica-fud-alarmas-sobre-criptografia-bitcoin/",
+      "title": "Vitalik Buterin acepta críticas a EIP-8037 y pide no acelerar Glamsterdam",
+      "link": "https://www.criptonoticias.com/tecnologia/vitalik-buterin-acepta-criticas-a-eip-8037-pide/",
       "source": "CriptoNoticias",
-      "summary": "El cofundador de Blockstream cuestiona el alarmismo generado por los recientes avances matemáticos de la IA y su impacto en la seguridad de Bitcoin. La nota…",
-      "pubDate": "2026-11-28T15:56:02.000Z"
+      "summary": "Vitalik propone que los core developers de Ethereum asuman la responsabilidad de ayudar a las aplicaciones afectadas por cambios como la EIP-8037. La nota Vi…",
+      "pubDate": "2026-11-28T18:55:53.000Z"
     },
     {
       "title": "Verde desesperanza",
@@ -23,25 +37,11 @@
       "pubDate": "2026-11-28T12:30:02.000Z"
     },
     {
-      "title": "Flash 24/7 | BBW día 1: Binance pide perdón por el hackeo y Hayes habla de agentes",
-      "link": "https://criptotendencia.com/2026/11/28/flash-binance-blockchain-week-dia-1-teng-hayes-celo/",
-      "source": "CriptoTendencia",
-      "summary": "En Binance Blockchain Week, Teng se disculpó por el hackeo, Hayes habló de agentes de IA y Celo anunció una alianza de divisas.",
-      "pubDate": "2026-11-28T14:30:08.000Z"
-    },
-    {
-      "title": "Garrahan: con 200 profesionales menos que en 2024, las atenciones en consultorios se redujeron 38%",
-      "link": "https://www.perfil.com/economia/garrahan-con-200-profesionales-menos-que-en-2024-las-atenciones-en-consultorios-se-redujeron-38-aZHEs9K8ycoJ",
-      "source": "Perfil",
-      "summary": "",
-      "pubDate": "2026-11-28T10:44:33.000Z"
-    },
-    {
-      "title": "Telegram alerta sobre hackeos a iPhone en medio de ataques contra wallets",
-      "link": "https://www.criptonoticias.com/seguridad-bitcoin/telegram-alerta-sobre-hackeos-a-iphone-medio-ataques/",
+      "title": "Cierran United Fidelity Bank: mayor quiebra de un banco en EE.UU. desde 2024",
+      "link": "https://www.criptonoticias.com/finanzas/cierran-united-fidelity-bank-mayor-quiebra-banco-ee/",
       "source": "CriptoNoticias",
-      "summary": "Pavel Durov urge a actualizar iOS ante una ola de ciberataques que pueden comprometer los iPhone con solo visitar una página web. La nota Telegram alerta sob…",
-      "pubDate": "2026-11-28T14:15:09.000Z"
+      "summary": "El cierre de United Fidelity Bank costará USD 1.830 millones al Fondo de Seguro de Depósitos de la FDIC. La nota Cierran United Fidelity Bank: mayor quiebra…",
+      "pubDate": "2026-11-28T17:32:28.000Z"
     }
   ]
 }
