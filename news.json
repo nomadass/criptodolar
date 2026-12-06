@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-05T17:51:12.678Z",
+  "updatedAt": "2026-12-06T02:11:47.868Z",
   "items": [
+    {
+      "title": "Al Gobierno le faltan US$ 1.400 millones para la meta de reservas de diciembre, pero el respaldo de Estados Unidos sostiene el programa con el FMI",
+      "link": "https://www.perfil.com/economia/al-gobierno-le-faltan-us-1.400-millones-para-la-meta-de-reservas-de-diciembre-pero-el-respaldo-de-estados-unidos-sostiene-el-programa-con-el-fmi-axJKP4o1J4JX",
+      "source": "Perfil",
+      "summary": "El BCRA tuvo una buena dinámica durante el primer semestre, pero bajó el ritmo de compras y no pudo retener los dólares que consiguió.",
+      "pubDate": "2026-12-05T21:30:37.000Z"
+    },
+    {
+      "title": "Espresso Systems prueba una transacción poscuántica en Bitcoin sin cambiar el protocolo",
+      "link": "https://criptotendencia.com/2026/12/06/espresso-prueba-transaccion-poscuantica-bitcoin-sin-cambiar-protocolo/",
+      "source": "CriptoTendencia",
+      "summary": "Espresso Systems probó en la red principal de Bitcoin un método poscuántico sin cambiar el protocolo, aunque todavía no está auditado.",
+      "pubDate": "2026-12-06T01:28:45.000Z"
+    },
+    {
+      "title": "Bitcoin llegó a desplomarse un 20% en 24 horas por el temor a que la inteligencia artificial y la computación cuántica rompan su cifrado",
+      "link": "https://www.perfil.com/economia/bitcoin-llego-a-desplomarse-un-20-en-24-horas-por-el-temor-a-que-la-inteligencia-artificial-y-la-computacion-cuantica-rompan-su-cifrado-aCaXY6E7a9ha",
+      "source": "Perfil",
+      "summary": "La principal criptomoneda tocó los USD 41.000 y arrastró al resto del mercado digital, cuya capitalización retrocedió un 16%. Por la tarde recuperó terreno y…",
+      "pubDate": "2026-12-05T18:26:04.000Z"
+    },
+    {
+      "title": "¿Cuánto valdría bitcoin si supera la amenaza cuántica?",
+      "link": "https://criptotendencia.com/2026/12/06/cuanto-valdria-bitcoin-si-supera-la-amenaza-cuantica/",
+      "source": "CriptoTendencia",
+      "summary": "Bitcoin cayó hacia los $40.000 en medio del pánico al Q-Day. Una transición poscuántica creíble podría cambiar cuánto paga el mercado.",
+      "pubDate": "2026-12-06T00:00:00.000Z"
+    },
     {
       "title": "A contramano de la motosierra, el gasto en personal de la SIDE creció muy por encima del resto del Estado",
       "link": "https://www.perfil.com/economia/a-contramano-de-la-motosierra-el-gasto-en-personal-de-la-side-crecio-muy-por-encima-del-resto-del-estado-avKX29s1GELS",
@@ -9,39 +37,11 @@
       "pubDate": "2026-12-05T16:50:22.000Z"
     },
     {
-      "title": "Andreas Antonopoulos despierta ante el pánico en el mercado de Bitcoin",
-      "link": "https://www.criptonoticias.com/comunidad/andreas-antonopoulos-despierta-ante-panico-mercado-bitcoin/",
-      "source": "CriptoNoticias",
-      "summary": "El educador retirado del debate público explica por qué la amenaza cuántica no supone un peligro inmediato para Bitcoin. La nota Andreas Antonopoulos despier…",
-      "pubDate": "2026-12-05T17:49:02.000Z"
-    },
-    {
-      "title": "El fin de la era del petróleo y su impacto en la promesa de Vaca Muerta",
-      "link": "https://www.perfil.com/economia/el-fin-de-la-era-del-petroleo-y-su-impacto-en-la-promesa-de-vaca-muerta-aLish9E8URAJ",
-      "source": "Perfil",
-      "summary": "La electrificación rápida de China, y el mundo en general, puede poner en riesgo las promesas sobre el futuro próspero de Vaca Muerta.",
-      "pubDate": "2026-12-05T16:03:44.000Z"
-    },
-    {
-      "title": "Metaplanet retira la lista que permitía verificar sus reservas de bitcoin",
-      "link": "https://criptotendencia.com/2026/12/05/metaplanet-retira-direcciones-publicas-reservas-bitcoin/",
+      "title": "USDT supera a ETH y queda segundo por capitalización, detrás de BTC",
+      "link": "https://criptotendencia.com/2026/12/05/usdt-tether-supera-ethereum-capitalizacion-ether/",
       "source": "CriptoTendencia",
-      "summary": "Metaplanet dejó de publicar sus direcciones de bitcoin justo antes de revisar su política de ventas. Qué puede comprobarse desde fuera.",
-      "pubDate": "2026-12-05T16:17:12.000Z"
-    },
-    {
-      "title": "La canasta navideña aumentó 21% desde el año pasado",
-      "link": "https://www.perfil.com/economia/la-canasta-navidena-aumento-21-desde-el-ano-pasado-a8co70X1GhCV",
-      "source": "Perfil",
-      "summary": "",
-      "pubDate": "2026-12-05T07:37:47.000Z"
-    },
-    {
-      "title": "Flash 24/7 Crypto: el pánico por el Q-Day hunde a bitcoin y lleva el miedo a mínimos históricos",
-      "link": "https://criptotendencia.com/2026/12/05/flash-24-7-crypto-el-panico-por-el-q-day-hunde-a-bitcoin-y-lleva-el-miedo-a-minimos-historicos/",
-      "source": "CriptoTendencia",
-      "summary": "El temor al Q-Day desata una ola de ventas en el mercado cripto, con bitcoin en mínimos de casi tres años y el miedo en niveles históricos.",
-      "pubDate": "2026-12-05T15:50:44.000Z"
+      "summary": "El USDT de Tether pasó al segundo puesto por capitalización. La caída del ether explica el cruce, pese a que hay menos USDT en circulación.",
+      "pubDate": "2026-12-05T23:21:46.000Z"
     }
   ]
 }
