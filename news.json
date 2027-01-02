@@ -1,12 +1,40 @@
 {
-  "updatedAt": "2027-01-01T17:13:41.496Z",
+  "updatedAt": "2027-01-02T01:52:43.705Z",
   "items": [
     {
-      "title": "Advierten que los ingresos no laborales son más significativos para el 40% de menores recursos que hace una década",
-      "link": "https://www.perfil.com/economia/advierten-que-los-ingresos-no-laborales-son-mas-significativos-para-el-40-de-menores-recursos-que-hace-una-decada-aeC7h9Y0UU1S",
+      "title": "La nueva ley europea contra la deforestación pone bajo presión a las exportaciones argentinas de carne y soja",
+      "link": "https://www.perfil.com/economia/la-nueva-ley-europea-contra-la-deforestacion-pone-bajo-presion-a-las-exportaciones-argentinas-de-carne-y-soja-a1vRm7w7JxH5",
       "source": "Perfil",
-      "summary": "Según el Instituto Argentina Grande en base a datos del Indec, ganaron terreno tanto las jubilaciones como los ingresos por seguridad social para compensar e…",
-      "pubDate": "2027-01-01T11:00:00.000Z"
+      "summary": "La normativa de la Unión Europea comenzó a aplicarse el 30 de diciembre y exige demostrar que los productos comercializados en el bloque no provienen de tier…",
+      "pubDate": "2027-01-02T00:53:34.000Z"
+    },
+    {
+      "title": "Siete curiosidades de los primeros días de Bitcoin",
+      "link": "https://criptotendencia.com/2027/01/01/siete-curiosidades-de-los-primeros-dias-de-bitcoin/",
+      "source": "CriptoTendencia",
+      "summary": "Desde una página que regalaba 5 BTC hasta el símbolo original de la criptomoneda, descubre siete curiosidades de los primeros días de Bitcoin.",
+      "pubDate": "2027-01-01T18:16:00.000Z"
+    },
+    {
+      "title": "Cuenta DNI renueva sus promociones de enero con topes semanales más altos y beneficios juveniles",
+      "link": "https://www.perfil.com/economia/cuenta-dni-renueva-sus-promociones-de-enero-con-topes-semanales-mas-altos-y-beneficios-juveniles-a50-jsm-aEfLP2B65MaK",
+      "source": "Perfil",
+      "summary": "La entidad pública provincial amplía el reintegro para gastronomía adolescente durante el verano y cuadruplica los montos en marcas clásicas.",
+      "pubDate": "2027-01-02T00:52:49.000Z"
+    },
+    {
+      "title": "Binance Wallet suspende el puente Relay tras un incidente de seguridad",
+      "link": "https://www.criptonoticias.com/seguridad-bitcoin/binance-wallet-suspende-puente-relay-tras-incidente-seguridad/",
+      "source": "CriptoNoticias",
+      "summary": "El monedero bloqueó contratos del proveedor externo luego de que un fallo generara 6.200 ETH en depósitos falsos. La nota Binance Wallet suspende el puente R…",
+      "pubDate": "2027-01-01T17:47:55.000Z"
+    },
+    {
+      "title": "La inflación esperada alcanzó el 32,6% según el informe de Di Tella",
+      "link": "https://www.perfil.com/economia/la-inflacion-esperada-alcanzo-el-326-segun-el-informe-de-di-tella-aOiJy7u0pzHB",
+      "source": "Perfil",
+      "summary": "El indicador revirtió parte de la caída registrada en noviembre, aunque permaneció por debajo del nivel de octubre. El Gran Buenos Aires registró el mayor in…",
+      "pubDate": "2027-01-02T00:51:53.000Z"
     },
     {
       "title": "De valer cero a convertirse en un activo financiero global",
@@ -14,34 +42,6 @@
       "source": "CriptoTendencia",
       "summary": "De las primeras transacciones en 2009 a su llegada a Wall Street: así evolucionó Bitcoin hasta convertirse en un activo financiero global.",
       "pubDate": "2027-01-01T16:53:00.000Z"
-    },
-    {
-      "title": "Uno por uno, todos los aumentos que llegan en enero de 2027",
-      "link": "https://www.perfil.com/economia/uno-por-uno-todos-los-aumentos-que-llegan-en-enero-de-2027-alsvY8h6fiL8",
-      "source": "Perfil",
-      "summary": "El subte pasa los $2.000, suben colectivos y prepagas, y se actualizan alquileres, peajes, tarifas de luz y gas e impuestos desde el 1° de enero.",
-      "pubDate": "2026-12-31T23:46:02.000Z"
-    },
-    {
-      "title": "En 2027 Bitcoin entra en nuestra vida por una puerta distinta",
-      "link": "https://www.criptonoticias.com/comunidad/adopcion/2027-bitcoin-entra-nuestra-vida-puerta-distinta/",
-      "source": "CriptoNoticias",
-      "summary": "La adopción de criptomonedas crece de forma casi intangible: stablecoins en remesas y comercio, bancos ofreciendo custodia y regulación en marcha. La nota En…",
-      "pubDate": "2027-01-01T15:50:00.000Z"
-    },
-    {
-      "title": "Miles de familias comienzan 2027 con tarjetas bloqueadas por el hackeo a Prisma",
-      "link": "https://www.perfil.com/sociedad/hackearon-a-prisma-y-bloquearon-las-compras-online-con-miles-de-tarjetas-avMiL0t47kGp",
-      "source": "Perfil",
-      "summary": "Tras un acceso no autorizado en la procesadora que comprometió datos sensibles, los bancos aplicaron restricciones preventivas. Según cada entidad, la medida…",
-      "pubDate": "2026-12-31T22:43:30.000Z"
-    },
-    {
-      "title": "Hayek ya había advertido sobre Milei",
-      "link": "https://www.criptonoticias.com/opinion/hayek-advertido-milei-bitcoin-registros/",
-      "source": "CriptoNoticias",
-      "summary": "Su gobierno suma registros, vigilancia y un manual de incautación sobre Bitcoin, mientras conserva los vetos del kirchnerismo. La nota Hayek ya había adverti…",
-      "pubDate": "2027-01-01T14:41:49.000Z"
     }
   ]
 }
